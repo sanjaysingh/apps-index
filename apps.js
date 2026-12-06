@@ -111,6 +111,11 @@ window.APPS = [
         keywords: ['password', 'passphrase', 'generator', 'random', 'secure', 'characters', 'symbols', 'special characters', 'strength']
     },
     {
+        title: 'PyCraft — Learn Python',
+        url: 'https://pycraft.sanjaysingh.net',
+        keywords: ['pycraft', 'learn python', 'python', 'tutorial', 'course', 'lessons', 'programming', 'pyodide', 'beginner', 'coding', 'numpy', 'pandas']
+    },
+    {
         title: 'QR Code Generator',
         url: 'https://qrcode.sanjaysingh.net',
         keywords: ['qr', 'qrcode', 'qr code', 'barcode', 'scan', 'generator', '2d code', 'matrix']
